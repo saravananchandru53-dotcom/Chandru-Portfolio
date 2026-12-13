@@ -209,3 +209,13 @@
     <footer>
       <p>&copy; 2026 Chandru S. All Rights Reserved.</p>
     </footer>
+ <script>
+      document.querySelectorAll("nav a").forEach((link) => {
+        link.addEventListener("click", () => {
+          document.getElementById("menu-toggle").checked = false;
+        });
+      });
+    </script>
+  </body>
+</html>
+
